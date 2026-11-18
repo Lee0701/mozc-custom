@@ -1,18 +1,17 @@
-import com.android.build.api.dsl.Packaging
+import com.android.build.api.dsl.ApplicationExtension
 
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.jetbrains.kotlin.android)
 }
 
-android {
+configure<ApplicationExtension> {
     namespace = "io.github.lee0701.mozc.custom"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "io.github.lee0701.mozc.custom"
         minSdk = 21
-        targetSdk = 36
+        targetSdk = 37
         versionCode = 6028152
         versionName = "2.23.2815.103-arm"
 
@@ -31,9 +30,6 @@ android {
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_1_8
         targetCompatibility = JavaVersion.VERSION_1_8
-    }
-    kotlinOptions {
-        jvmTarget = "1.8"
     }
     packaging {
         resources.excludes.add("META-INF/DEPENDENCIES")

@@ -1,6 +1,5 @@
 [versions]
-agp = "8.13.0"
-kotlin = "2.0.0"
+agp = "9.5.1"
 appcompat = "1.7.1"
 coreKtx = "1.17.0"
 espressoCore = "3.7.0"
@@ -28,5 +27,4 @@ jsr305 = { group = "com.google.code.findbugs", name = "jsr305", version.ref = "j
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
-jetbrains-kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 
