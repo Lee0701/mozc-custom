@@ -32,7 +32,7 @@
 
 <merge
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:mozc="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
     android:layout_height="fill_parent"
     android:clickable="true" >
@@ -95,8 +95,8 @@
                                 android:contentDescription="@string/cd_symbol_window_backspace"
                                 android:focusable="true"
                                 android:scaleType="fitCenter"
-                                mozc:rawSrc="@raw/twelvekeys__function__delete__icon"
-                                mozc:maxImageHeight="@dimen/default_function_icon_height" />
+                                app:mozc_rawSrc="@raw/twelvekeys__function__delete__icon"
+                                app:mozc_maxImageHeight="@dimen/default_function_icon_height" />
                         </LinearLayout>
                     </FrameLayout>
 
@@ -225,8 +225,8 @@
                 android:contentDescription="@string/cd_close_symbol_window"
                 android:scaleType="fitCenter"
                 android:soundEffectsEnabled="false"
-                mozc:rawSrc="@raw/symbol__function__close"
-                mozc:maxImageWidth="@dimen/symbol_close_button_width" />
+                app:mozc_rawSrc="@raw/symbol__function__close"
+                app:mozc_maxImageWidth="@dimen/symbol_close_button_width" />
 
             <View
                 android:id="@+id/symbol_view_close_button_separator"
@@ -243,7 +243,7 @@
                 android:padding="0dip"
                 android:scaleType="fitCenter"
                 android:soundEffectsEnabled="false"
-                mozc:maxImageHeight="@dimen/symbol_major_number_height" />
+                app:mozc_maxImageHeight="@dimen/symbol_major_number_height" />
 
             <io.github.lee0701.mozc.custom.view.MozcImageButton
                 android:id="@+id/category_selector_major_symbol"
@@ -254,7 +254,7 @@
                 android:padding="0dip"
                 android:scaleType="fitCenter"
                 android:soundEffectsEnabled="false"
-                mozc:maxImageHeight="@dimen/symbol_major_symbol_height" />
+                app:mozc_maxImageHeight="@dimen/symbol_major_symbol_height" />
 
             <io.github.lee0701.mozc.custom.view.MozcImageButton
                 android:id="@+id/category_selector_major_emoticon"
@@ -265,7 +265,7 @@
                 android:padding="0dip"
                 android:scaleType="fitCenter"
                 android:soundEffectsEnabled="false"
-                mozc:maxImageHeight="@dimen/symbol_major_emoticon_height" />
+                app:mozc_maxImageHeight="@dimen/symbol_major_emoticon_height" />
 
             <io.github.lee0701.mozc.custom.view.MozcImageButton
                 android:id="@+id/category_selector_major_emoji"
@@ -276,7 +276,7 @@
                 android:padding="0dip"
                 android:scaleType="fitCenter"
                 android:soundEffectsEnabled="false"
-                mozc:maxImageHeight="@dimen/symbol_major_emoji_height" />
+                app:mozc_maxImageHeight="@dimen/symbol_major_emoji_height" />
 
             <View
                 android:id="@+id/symbol_view_enter_button_separator"
@@ -293,8 +293,8 @@
                 android:contentDescription="@string/cd_symbol_window_enter"
                 android:focusable="true"
                 android:scaleType="fitCenter"
-                mozc:rawSrc="@raw/function__enter__icon"
-                mozc:maxImageWidth="@dimen/keyboard_enter_width" />
+                app:mozc_rawSrc="@raw/function__enter__icon"
+                app:mozc_maxImageWidth="@dimen/keyboard_enter_width" />
         </LinearLayout>
     </LinearLayout>
 

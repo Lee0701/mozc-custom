@@ -31,7 +31,7 @@
 -->
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:mozc="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:gravity="end"
@@ -47,8 +47,8 @@
         android:paddingEnd="5dip"
         android:paddingStart="5dip"
         android:soundEffectsEnabled="false"
-        mozc:rawSrc="@raw/microphone"
-        mozc:maxImageHeight="@dimen/button_frame_microphone_height"
+        app:mozc_rawSrc="@raw/microphone"
+        app:mozc_maxImageHeight="@dimen/button_frame_microphone_height"
         android:visibility="gone" />
 
 </LinearLayout>

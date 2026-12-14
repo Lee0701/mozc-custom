@@ -30,7 +30,7 @@
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
-                  xmlns:mozc="http://schemas.android.com/apk/res-auto" >
+                  xmlns:app="http://schemas.android.com/apk/res-auto" >
   <PreferenceCategory android:title="@string/pref_software_keyboard_category_title">
 
     <!-- Short cut to the current keyboard layout. The values will be stored to

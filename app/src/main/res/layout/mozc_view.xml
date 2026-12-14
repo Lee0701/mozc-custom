@@ -81,7 +81,7 @@ MozcView(Frame)
 -->
 <io.github.lee0701.mozc.custom.MozcView
     xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:mozc="http://schemas.android.com/apk/res-auto"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="fill_parent"
     android:layout_height="fill_parent"
     android:visibility="gone" >
@@ -206,7 +206,7 @@ MozcView(Frame)
                                         android:layout_height="fill_parent"
                                         android:layout_gravity="left|bottom"
                                         android:soundEffectsEnabled="false"
-                                        mozc:maxImageHeight="@dimen/default_function_icon_height" />
+                                        app:mozc_maxImageHeight="@dimen/default_function_icon_height" />
 
                                     <io.github.lee0701.mozc.custom.view.MozcImageView
                                         android:id="@+id/widen_button"
@@ -215,7 +215,7 @@ MozcView(Frame)
                                         android:layout_gravity="right|bottom"
                                         android:soundEffectsEnabled="false"
                                         android:contentDescription="@string/cd_narrow_frame_widen_button"
-                                        mozc:maxImageHeight="@dimen/default_function_icon_height" />
+                                        app:mozc_maxImageHeight="@dimen/default_function_icon_height" />
                                 </FrameLayout>
                             </io.github.lee0701.mozc.custom.NarrowFrameView>
 

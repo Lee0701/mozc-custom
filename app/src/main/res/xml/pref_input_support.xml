@@ -30,7 +30,7 @@
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
-                  xmlns:mozc="http://schemas.android.com/apk/res-auto" >
+                  xmlns:app="http://schemas.android.com/apk/res-auto" >
   <PreferenceCategory android:title="@string/pref_input_feedback_category_title" >
     <CheckBoxPreference
         android:defaultValue="false"
@@ -44,10 +44,10 @@
         android:title="@string/pref_haptic_feedback_duration_title"
         android:max="250"
         android:dependency="pref_haptic_feedback_key"
-        mozc:seekbar_offset="0"
-        mozc:seekbar_low_text="@string/pref_haptic_feedback_duration_low_text"
-        mozc:seekbar_high_text="@string/pref_haptic_feedback_duration_high_text"
-        mozc:seekbar_unit="ms" />
+        app:mozc_seekbar_offset="0"
+        app:mozc_seekbar_low_text="@string/pref_haptic_feedback_duration_low_text"
+        app:mozc_seekbar_high_text="@string/pref_haptic_feedback_duration_high_text"
+        app:mozc_seekbar_unit="ms" />
 
     <CheckBoxPreference
         android:defaultValue="false"
@@ -61,10 +61,10 @@
         android:title="@string/pref_sound_feedback_volume_title"
         android:dependency="pref_sound_feedback_key"
         android:max="100"
-        mozc:seekbar_offset="0"
-        mozc:seekbar_low_text="@string/pref_sound_feedback_volume_low_text"
-        mozc:seekbar_middle_text="@string/pref_sound_feedback_volume_middle_text"
-        mozc:seekbar_high_text="@string/pref_sound_feedback_volume_high_text" />
+        app:mozc_seekbar_offset="0"
+        app:mozc_seekbar_low_text="@string/pref_sound_feedback_volume_low_text"
+        app:mozc_seekbar_middle_text="@string/pref_sound_feedback_volume_middle_text"
+        app:mozc_seekbar_high_text="@string/pref_sound_feedback_volume_high_text" />
 
     <CheckBoxPreference
         android:defaultValue="true"
@@ -76,8 +76,8 @@
   <PreferenceCategory android:title="@string/pref_other_input_support_preference_category_title">
     <io.github.lee0701.mozc.custom.preference.MozcMultiSelectListPreference
         android:defaultValue="@array/pref_fullscreen_default_values"
-        mozc:entries="@array/pref_fullscreen_entries"
-        mozc:entryKeys="@array/pref_fullscreen_keys"
+        app:mozc_entries="@array/pref_fullscreen_entries"
+        app:mozc_entryKeys="@array/pref_fullscreen_keys"
         android:summary="@string/pref_fullscreen_description"
         android:title="@string/pref_fullscreen_title" />
 

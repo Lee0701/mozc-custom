@@ -122,8 +122,8 @@ public class MozcMultiSelectListPreference extends DialogPreference {
     private void initialize(AttributeSet attrs) {
         TypedArray a =
                 getContext().obtainStyledAttributes(attrs, R.styleable.MozcMultiSelectListPreference);
-        entryList = a.getTextArray(R.styleable.MozcMultiSelectListPreference_entries);
-        keyList = a.getTextArray(R.styleable.MozcMultiSelectListPreference_entryKeys);
+        entryList = a.getTextArray(R.styleable.MozcMultiSelectListPreference_mozc_entries);
+        keyList = a.getTextArray(R.styleable.MozcMultiSelectListPreference_mozc_entryKeys);
         a.recycle();
     }
 

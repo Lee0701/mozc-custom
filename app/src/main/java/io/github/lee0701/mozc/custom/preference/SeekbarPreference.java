@@ -103,11 +103,11 @@ public class SeekbarPreference extends Preference {
         int[] attributeArray = {
                 android.R.attr.max,
                 android.R.attr.progress,
-                R.attr.seekbar_offset,
-                R.attr.seekbar_unit,
-                R.attr.seekbar_low_text,
-                R.attr.seekbar_middle_text,
-                R.attr.seekbar_high_text,
+                R.attr.mozc_seekbar_offset,
+                R.attr.mozc_seekbar_unit,
+                R.attr.mozc_seekbar_low_text,
+                R.attr.mozc_seekbar_middle_text,
+                R.attr.mozc_seekbar_high_text,
         };
         TypedArray typedArray = context.obtainStyledAttributes(attrs, attributeArray);
         try {

@@ -30,1405 +30,1405 @@
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 -->
 <Keyboard
-    xmlns:mozc="http://schemas.android.com/apk/res-auto"
-    mozc:keyboardContentDescription="@string/cd_keyboard_alphabet"
-    mozc:keyBackground="qwertyRegular"
-    mozc:keyWidth="10%p" mozc:keyHeight="21%p"
-    mozc:horizontalGap="0.3%p" mozc:verticalGap="4%p"
-    mozc:popUpHeight="@dimen/key_preview_height"
-    mozc:popUpIconHeight="@dimen/key_preview_qwerty_icon_height"
-    mozc:popUpXOffset="0dip" mozc:popUpYOffset="@dimen/mini_keyboard_vertical_correction"
-    mozc:defaultIconWidth="@dimen/unlimited"
-    mozc:defaultIconHeight="@dimen/keyboard_qwerty_default_height"
-    mozc:defaultHorizontalPadding="@fraction/keyboard_qwerty_default_horizontal_padding"
-    mozc:defaultVerticalPadding="@fraction/keyboard_qwerty_default_vertical_padding">
-  <Row mozc:rowEdgeFlags="top" mozc:keyHeight="0dip" mozc:verticalGap="2%p" />
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:mozc_keyboardContentDescription="@string/cd_keyboard_alphabet"
+    app:mozc_keyBackground="qwertyRegular"
+    app:mozc_keyWidth="10%p" app:mozc_keyHeight="21%p"
+    app:mozc_horizontalGap="0.3%p" app:mozc_verticalGap="4%p"
+    app:mozc_popUpHeight="@dimen/key_preview_height"
+    app:mozc_popUpIconHeight="@dimen/key_preview_qwerty_icon_height"
+    app:mozc_popUpXOffset="0dip" app:mozc_popUpYOffset="@dimen/mini_keyboard_vertical_correction"
+    app:mozc_defaultIconWidth="@dimen/unlimited"
+    app:mozc_defaultIconHeight="@dimen/keyboard_qwerty_default_height"
+    app:mozc_defaultHorizontalPadding="@fraction/keyboard_qwerty_default_horizontal_padding"
+    app:mozc_defaultVerticalPadding="@fraction/keyboard_qwerty_default_vertical_padding">
+  <Row app:mozc_rowEdgeFlags="top" app:mozc_keyHeight="0dip" app:mozc_verticalGap="2%p" />
   <Row>
-    <Key mozc:keyEdgeFlags="left">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_q">
+    <Key app:mozc_keyEdgeFlags="left">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_q">
         <Flick>
-          <KeyEntity mozc:sourceId="1"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_q"
-                     mozc:longPressKeyCode="@integer/uchar_digit_one"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_q">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_q"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_one" />
+          <KeyEntity app:mozc_sourceId="1"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_q"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_one"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_q">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_q"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_one" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="121"
-                     mozc:keyCode="@integer/uchar_digit_one"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_one">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_one" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="121"
+                     app:mozc_keyCode="@integer/uchar_digit_one"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_one">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_one" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="69"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_q"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_q">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_q" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="69"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_q"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_q">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_q" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_q"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_q"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="2"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_q"
-                     mozc:longPressKeyCode="@integer/uchar_digit_one"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_q">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_q"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_one" />
+          <KeyEntity app:mozc_sourceId="2"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_q"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_one"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_q">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_q"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_one" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="122"
-                     mozc:keyCode="@integer/uchar_digit_one"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_one">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_one" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="122"
+                     app:mozc_keyCode="@integer/uchar_digit_one"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_one">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_one" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="70"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_q"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_q">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_q" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_w">
-        <Flick>
-          <KeyEntity mozc:sourceId="3"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_w"
-                     mozc:longPressKeyCode="@integer/uchar_digit_two"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_w">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_w"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_two" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="123"
-                     mozc:keyCode="@integer/uchar_digit_two"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_two">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_two" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="71"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_w"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_w">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_w" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_w"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="4"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_w"
-                     mozc:longPressKeyCode="@integer/uchar_digit_two"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_w">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_w"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_two" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="124"
-                     mozc:keyCode="@integer/uchar_digit_two"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_two">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_two" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="72"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_w"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_w">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_w" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="70"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_q"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_q">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_q" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_e">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_w">
         <Flick>
-          <KeyEntity mozc:sourceId="5"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_e"
-                     mozc:longPressKeyCode="@integer/uchar_digit_three"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_e">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_e"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_three" />
+          <KeyEntity app:mozc_sourceId="3"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_w"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_two"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_w">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_w"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_two" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="125"
-                     mozc:keyCode="@integer/uchar_digit_three"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_three">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_three" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="123"
+                     app:mozc_keyCode="@integer/uchar_digit_two"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_two">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_two" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="73"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_e"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_e">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_e" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="71"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_w"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_w">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_w" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_e"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_w"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="6"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_e"
-                     mozc:longPressKeyCode="@integer/uchar_digit_three"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_e">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_e"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_three" />
+          <KeyEntity app:mozc_sourceId="4"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_w"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_two"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_w">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_w"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_two" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="126"
-                     mozc:keyCode="@integer/uchar_digit_three"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_three">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_three" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="124"
+                     app:mozc_keyCode="@integer/uchar_digit_two"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_two">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_two" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="74"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_e"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_e">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_e" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_r">
-        <Flick>
-          <KeyEntity mozc:sourceId="7"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_r"
-                     mozc:longPressKeyCode="@integer/uchar_digit_four"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_r">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_r"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_four" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="127"
-                     mozc:keyCode="@integer/uchar_digit_four"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_four">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_four" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="75"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_r"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_r">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_r" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_r"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="8"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_r"
-                     mozc:longPressKeyCode="@integer/uchar_digit_four"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_r">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_r"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_four" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="128"
-                     mozc:keyCode="@integer/uchar_digit_four"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_four">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_four" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="76"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_r"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_r">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_r" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="72"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_w"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_w">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_w" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_t">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_e">
         <Flick>
-          <KeyEntity mozc:sourceId="9"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_t"
-                     mozc:longPressKeyCode="@integer/uchar_digit_five"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_t">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_t"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_five" />
+          <KeyEntity app:mozc_sourceId="5"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_e"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_three"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_e">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_e"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_three" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="129"
-                     mozc:keyCode="@integer/uchar_digit_five"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_five">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_five" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="125"
+                     app:mozc_keyCode="@integer/uchar_digit_three"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_three">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_three" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="77"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_t"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_t">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_t" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="73"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_e"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_e">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_e" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_t"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_e"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="10"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_t"
-                     mozc:longPressKeyCode="@integer/uchar_digit_five"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_t">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_t"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_five" />
+          <KeyEntity app:mozc_sourceId="6"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_e"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_three"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_e">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_e"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_three" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="130"
-                     mozc:keyCode="@integer/uchar_digit_five"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_five">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_five" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="126"
+                     app:mozc_keyCode="@integer/uchar_digit_three"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_three">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_three" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="78"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_t"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_t">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_t" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_y">
-        <Flick>
-          <KeyEntity mozc:sourceId="11"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_y"
-                     mozc:longPressKeyCode="@integer/uchar_digit_six"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_y">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_y"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_six" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="131"
-                     mozc:keyCode="@integer/uchar_digit_six"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_six">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_six" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="79"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_y"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_y">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_y" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_y"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="12"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_y"
-                     mozc:longPressKeyCode="@integer/uchar_digit_six"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_y">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_y"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_six" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="132"
-                     mozc:keyCode="@integer/uchar_digit_six"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_six">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_six" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="80"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_y"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_y">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_y" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="74"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_e"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_e">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_e" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_u">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_r">
         <Flick>
-          <KeyEntity mozc:sourceId="13"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_u"
-                     mozc:longPressKeyCode="@integer/uchar_digit_seven"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_u">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_u"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_seven" />
+          <KeyEntity app:mozc_sourceId="7"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_r"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_four"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_r">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_r"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_four" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="133"
-                     mozc:keyCode="@integer/uchar_digit_seven"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_seven">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_seven" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="127"
+                     app:mozc_keyCode="@integer/uchar_digit_four"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_four">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_four" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="81"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_u"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_u">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_u" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="75"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_r"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_r">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_r" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_u"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_r"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="14"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_u"
-                     mozc:longPressKeyCode="@integer/uchar_digit_seven"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_u">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_u"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_seven" />
+          <KeyEntity app:mozc_sourceId="8"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_r"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_four"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_r">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_r"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_four" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="134"
-                     mozc:keyCode="@integer/uchar_digit_seven"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_seven">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_seven" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="128"
+                     app:mozc_keyCode="@integer/uchar_digit_four"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_four">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_four" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="82"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_u"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_u">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_u" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_i">
-        <Flick>
-          <KeyEntity mozc:sourceId="15"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_i"
-                     mozc:longPressKeyCode="@integer/uchar_digit_eight"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_i">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_i"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_eight" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="135"
-                     mozc:keyCode="@integer/uchar_digit_eight"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_eight">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_eight" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="83"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_i"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_i">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_i" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_i"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="16"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_i"
-                     mozc:longPressKeyCode="@integer/uchar_digit_eight"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_i">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_i"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_eight" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="136"
-                     mozc:keyCode="@integer/uchar_digit_eight"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_eight">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_eight" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="84"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_i"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_i">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_i" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="76"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_r"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_r">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_r" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_o">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_t">
         <Flick>
-          <KeyEntity mozc:sourceId="17"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_o"
-                     mozc:longPressKeyCode="@integer/uchar_digit_nine"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_o">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_o"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_nine" />
+          <KeyEntity app:mozc_sourceId="9"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_t"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_five"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_t">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_t"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_five" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="137"
-                     mozc:keyCode="@integer/uchar_digit_nine"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_nine">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_nine" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="129"
+                     app:mozc_keyCode="@integer/uchar_digit_five"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_five">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_five" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="85"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_o"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_o">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_o" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="77"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_t"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_t">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_t" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_o"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_t"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="18"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_o"
-                     mozc:longPressKeyCode="@integer/uchar_digit_nine"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_o">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_o"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_nine" />
+          <KeyEntity app:mozc_sourceId="10"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_t"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_five"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_t">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_t"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_five" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="138"
-                     mozc:keyCode="@integer/uchar_digit_nine"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_nine">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_nine" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="130"
+                     app:mozc_keyCode="@integer/uchar_digit_five"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_five">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_five" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="86"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_o"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_o">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_o" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="78"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_t"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_t">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_t" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyEdgeFlags="right">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_p">
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_y">
         <Flick>
-          <KeyEntity mozc:sourceId="19"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_p"
-                     mozc:longPressKeyCode="@integer/uchar_digit_zero"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_p">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_p"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_zero" />
+          <KeyEntity app:mozc_sourceId="11"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_y"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_six"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_y">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_y"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_six" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="139"
-                     mozc:keyCode="@integer/uchar_digit_zero"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_zero">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_zero" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="131"
+                     app:mozc_keyCode="@integer/uchar_digit_six"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_six">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_six" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="87"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_p"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_p">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_capital_letter_p" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="79"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_y"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_y">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_y" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_p"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_y"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="20"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_p"
-                     mozc:longPressKeyCode="@integer/uchar_digit_zero"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_p">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_p"
-                   mozc:popUpLongPressIcon="@raw/qwerty__keyicon__digit_zero" />
+          <KeyEntity app:mozc_sourceId="12"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_y"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_six"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_y">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_y"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_six" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="up">
-          <KeyEntity mozc:sourceId="140"
-                     mozc:keyCode="@integer/uchar_digit_zero"
-                     mozc:keyIcon="@raw/qwerty__keyicon__digit_zero">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__digit_zero" />
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="132"
+                     app:mozc_keyCode="@integer/uchar_digit_six"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_six">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_six" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="88"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_p"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_p">
-            <PopUp mozc:popUpIcon="@raw/qwerty__popup__latin_small_letter_p" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="80"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_y"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_y">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_y" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_u">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="13"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_u"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_seven"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_u">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_u"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_seven" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="133"
+                     app:mozc_keyCode="@integer/uchar_digit_seven"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_seven">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_seven" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="81"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_u"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_u">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_u" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_u"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="14"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_u"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_seven"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_u">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_u"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_seven" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="134"
+                     app:mozc_keyCode="@integer/uchar_digit_seven"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_seven">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_seven" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="82"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_u"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_u">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_u" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_i">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="15"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_i"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_eight"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_i">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_i"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_eight" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="135"
+                     app:mozc_keyCode="@integer/uchar_digit_eight"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_eight">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_eight" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="83"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_i"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_i">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_i" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_i"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="16"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_i"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_eight"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_i">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_i"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_eight" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="136"
+                     app:mozc_keyCode="@integer/uchar_digit_eight"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_eight">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_eight" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="84"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_i"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_i">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_i" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_o">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="17"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_o"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_nine"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_o">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_o"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_nine" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="137"
+                     app:mozc_keyCode="@integer/uchar_digit_nine"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_nine">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_nine" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="85"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_o"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_o">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_o" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_o"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="18"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_o"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_nine"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_o">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_o"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_nine" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="138"
+                     app:mozc_keyCode="@integer/uchar_digit_nine"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_nine">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_nine" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="86"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_o"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_o">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_o" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key app:mozc_keyEdgeFlags="right">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_p">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="19"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_p"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_zero"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_p">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_small_letter_p"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_zero" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="139"
+                     app:mozc_keyCode="@integer/uchar_digit_zero"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_zero">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_zero" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="87"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_p"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_p">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_capital_letter_p" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_p"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="20"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_p"
+                     app:mozc_longPressKeyCode="@integer/uchar_digit_zero"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_p">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__popup__latin_capital_letter_p"
+                   app:mozc_popUpLongPressIcon="@raw/qwerty__keyicon__digit_zero" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="up">
+          <KeyEntity app:mozc_sourceId="140"
+                     app:mozc_keyCode="@integer/uchar_digit_zero"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__digit_zero">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__digit_zero" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="88"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_p"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_p">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__popup__latin_small_letter_p" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
   </Row>
   <Row>
-    <Spacer mozc:keyWidth="5%p" mozc:keyBackground="transparent" />
-    <Key mozc:keyEdgeFlags="left">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_a">
+    <Spacer app:mozc_keyWidth="5%p" app:mozc_keyBackground="transparent" />
+    <Key app:mozc_keyEdgeFlags="left">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_a">
         <Flick>
-          <KeyEntity mozc:sourceId="21"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_a"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_a">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_a" />
+          <KeyEntity app:mozc_sourceId="21"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_a"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_a">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_a" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="89"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_a"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_a">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_a" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="89"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_a"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_a">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_a" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_a"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_a"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="22"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_a"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_a">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_a" />
+          <KeyEntity app:mozc_sourceId="22"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_a"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_a">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_a" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="90"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_a"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_a">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_a" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_s">
-        <Flick>
-          <KeyEntity mozc:sourceId="23"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_s"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_s">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_s" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="91"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_s"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_s">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_s" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_s"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="24"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_s"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_s">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_s" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="92"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_s"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_s">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_s" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="90"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_a"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_a">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_a" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_d">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_s">
         <Flick>
-          <KeyEntity mozc:sourceId="25"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_d"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_d">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_d" />
+          <KeyEntity app:mozc_sourceId="23"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_s"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_s">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_s" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="93"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_d"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_d">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_d" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="91"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_s"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_s">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_s" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_d"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_s"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="26"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_d"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_d">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_d" />
+          <KeyEntity app:mozc_sourceId="24"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_s"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_s">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_s" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="94"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_d"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_d">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_d" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_f">
-        <Flick>
-          <KeyEntity mozc:sourceId="27"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_f"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_f">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_f" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="95"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_f"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_f">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_f" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_f"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="28"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_f"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_f">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_f" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="96"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_f"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_f">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_f" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="92"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_s"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_s">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_s" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_g">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_d">
         <Flick>
-          <KeyEntity mozc:sourceId="29"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_g"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_g">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_g" />
+          <KeyEntity app:mozc_sourceId="25"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_d"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_d">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_d" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="97"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_g"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_g">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_g" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="93"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_d"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_d">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_d" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_g"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_d"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="30"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_g"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_g">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_g" />
+          <KeyEntity app:mozc_sourceId="26"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_d"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_d">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_d" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="98"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_g"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_g">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_g" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_h">
-        <Flick>
-          <KeyEntity mozc:sourceId="31"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_h"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_h">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_h" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="99"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_h"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_h">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_h" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_h"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="32"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_h"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_h">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_h" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="100"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_h"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_h">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_h" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="94"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_d"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_d">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_d" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_j">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_f">
         <Flick>
-          <KeyEntity mozc:sourceId="33"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_j"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_j">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_j" />
+          <KeyEntity app:mozc_sourceId="27"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_f"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_f">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_f" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="101"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_j"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_j">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_j" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="95"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_f"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_f">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_f" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_j"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_f"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="34"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_j"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_j">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_j" />
+          <KeyEntity app:mozc_sourceId="28"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_f"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_f">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_f" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="102"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_j"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_j">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_j" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="96"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_f"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_f">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_f" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_k">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_g">
         <Flick>
-          <KeyEntity mozc:sourceId="35"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_k"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_k">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_k" />
+          <KeyEntity app:mozc_sourceId="29"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_g"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_g">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_g" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="103"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_k"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_k">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_k" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="97"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_g"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_g">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_g" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_k"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_g"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="36"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_k"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_k">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_k" />
+          <KeyEntity app:mozc_sourceId="30"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_g"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_g">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_g" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="104"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_k"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_k">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_k" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key mozc:keyEdgeFlags="right">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_l">
-        <Flick>
-          <KeyEntity mozc:sourceId="37"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_l"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_l">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_l" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="105"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_l"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_l">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_l" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_l"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="38"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_l"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_l">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_l" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="106"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_l"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_l">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_l" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="98"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_g"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_g">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_g" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
-    <Spacer mozc:keyWidth="5%p" mozc:keyBackground="transparent" />
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_h">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="31"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_h"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_h">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_h" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="99"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_h"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_h">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_h" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_h"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="32"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_h"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_h">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_h" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="100"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_h"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_h">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_h" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_j">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="33"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_j"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_j">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_j" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="101"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_j"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_j">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_j" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_j"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="34"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_j"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_j">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_j" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="102"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_j"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_j">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_j" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_k">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="35"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_k"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_k">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_k" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="103"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_k"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_k">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_k" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_k"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="36"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_k"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_k">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_k" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="104"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_k"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_k">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_k" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key app:mozc_keyEdgeFlags="right">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_l">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="37"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_l"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_l">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_l" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="105"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_l"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_l">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_l" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_l"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="38"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_l"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_l">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_l" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="106"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_l"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_l">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_l" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Spacer app:mozc_keyWidth="5%p" app:mozc_keyBackground="transparent" />
   </Row>
   <Row>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="13%p" mozc:keyEdgeFlags="left" mozc:isModifier="true"
-         mozc:defaultIconWidth="@dimen/unlimited"
-         mozc:defaultIconHeight="@dimen/default_function_icon_height">
-      <KeyState mozc:contentDescription="@string/cd_key_shift"
-                mozc:nextMetaState="shift">
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="13%p" app:mozc_keyEdgeFlags="left" app:mozc_isModifier="true"
+         app:mozc_defaultIconWidth="@dimen/unlimited"
+         app:mozc_defaultIconHeight="@dimen/default_function_icon_height">
+      <KeyState app:mozc_contentDescription="@string/cd_key_shift"
+                app:mozc_nextMetaState="shift">
         <Flick>
-          <KeyEntity mozc:sourceId="39"
-                     mozc:keyCode="@integer/key_capslock"
-                     mozc:keyIcon="@raw/qwerty__shift_off" />
+          <KeyEntity app:mozc_sourceId="39"
+                     app:mozc_keyCode="@integer/key_capslock"
+                     app:mozc_keyIcon="@raw/qwerty__shift_off" />
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_capslock"
-                mozc:metaState="shift" mozc:nextMetaState="capsLock"
-                mozc:nextRemovedMetaStates="shift">
+      <KeyState app:mozc_contentDescription="@string/cd_key_capslock"
+                app:mozc_metaState="shift" app:mozc_nextMetaState="capsLock"
+                app:mozc_nextRemovedMetaStates="shift">
         <Flick>
-          <KeyEntity mozc:sourceId="40"
-                     mozc:keyCode="@integer/key_capslock"
-                     mozc:keyIcon="@raw/qwerty__shift_on" />
+          <KeyEntity app:mozc_sourceId="40"
+                     app:mozc_keyCode="@integer/key_capslock"
+                     app:mozc_keyIcon="@raw/qwerty__shift_on" />
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_capsunlock"
-                mozc:metaState="capsLock" mozc:nextRemovedMetaStates="capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_capsunlock"
+                app:mozc_metaState="capsLock" app:mozc_nextRemovedMetaStates="capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="41"
-                     mozc:keyCode="@integer/key_capslock"
-                     mozc:keyIcon="@raw/qwerty__caps_on" />
-        </Flick>
-      </KeyState>
-    </Key>
-    <Spacer mozc:keyWidth="2%" mozc:stick="right" mozc:keyBackground="transparent" />
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_z">
-        <Flick>
-          <KeyEntity mozc:sourceId="42"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_z"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_z">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_z" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="107"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_z"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_z">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_z" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_z"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="43"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_z"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_z">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_z" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="108"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_z"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_z">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_z" />
-          </KeyEntity>
+          <KeyEntity app:mozc_sourceId="41"
+                     app:mozc_keyCode="@integer/key_capslock"
+                     app:mozc_keyIcon="@raw/qwerty__caps_on" />
         </Flick>
       </KeyState>
     </Key>
+    <Spacer app:mozc_keyWidth="2%" app:mozc_stick="right" app:mozc_keyBackground="transparent" />
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_x">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_z">
         <Flick>
-          <KeyEntity mozc:sourceId="44"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_x"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_x">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_x" />
+          <KeyEntity app:mozc_sourceId="42"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_z"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_z">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_z" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="109"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_x"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_x">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_x" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="107"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_z"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_z">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_z" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_x"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_z"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="45"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_x"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_x">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_x" />
+          <KeyEntity app:mozc_sourceId="43"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_z"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_z">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_z" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="110"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_x"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_x">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_x" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="108"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_z"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_z">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_z" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_c">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_x">
         <Flick>
-          <KeyEntity mozc:sourceId="46"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_c"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_c">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_c" />
+          <KeyEntity app:mozc_sourceId="44"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_x"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_x">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_x" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="111"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_c"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_c">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_c" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="109"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_x"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_x">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_x" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_c"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_x"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="47"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_c"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_c">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_c" />
+          <KeyEntity app:mozc_sourceId="45"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_x"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_x">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_x" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="112"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_c"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_c">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_c" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_v">
-        <Flick>
-          <KeyEntity mozc:sourceId="48"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_v"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_v">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_v" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="113"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_v"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_v">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_v" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_v"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="49"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_v"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_v">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_v" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="114"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_v"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_v">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_v" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="110"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_x"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_x">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_x" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_b">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_c">
         <Flick>
-          <KeyEntity mozc:sourceId="50"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_b"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_b">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_b" />
+          <KeyEntity app:mozc_sourceId="46"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_c"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_c">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_c" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="115"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_b"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_b">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_b" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="111"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_c"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_c">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_c" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_b"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_c"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="51"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_b"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_b">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_b" />
+          <KeyEntity app:mozc_sourceId="47"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_c"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_c">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_c" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="116"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_b"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_b">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_b" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_n">
-        <Flick>
-          <KeyEntity mozc:sourceId="52"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_n"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_n">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_n" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="117"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_n"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_n">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_n" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_n"
-                mozc:metaState="shift|capsLock">
-        <Flick>
-          <KeyEntity mozc:sourceId="53"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_n"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_n">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_n" />
-          </KeyEntity>
-        </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="118"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_n"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_n">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_n" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="112"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_c"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_c">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_c" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
     <Key>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_small_letter_m">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_v">
         <Flick>
-          <KeyEntity mozc:sourceId="54"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_m"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_m">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_m" />
+          <KeyEntity app:mozc_sourceId="48"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_v"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_v">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_v" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="119"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_m"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_m">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_m" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="113"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_v"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_v">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_v" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_latin_capital_letter_m"
-                mozc:metaState="shift|capsLock">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_v"
+                app:mozc_metaState="shift|capsLock">
         <Flick>
-          <KeyEntity mozc:sourceId="55"
-                     mozc:keyCode="@integer/uchar_latin_capital_letter_m"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_capital_letter_m">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_m" />
+          <KeyEntity app:mozc_sourceId="49"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_v"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_v">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_v" />
           </KeyEntity>
         </Flick>
-        <Flick mozc:direction="down">
-          <KeyEntity mozc:sourceId="120"
-                     mozc:keyCode="@integer/uchar_latin_small_letter_m"
-                     mozc:keyIcon="@raw/qwerty__keyicon__latin_small_letter_m">
-            <PopUp mozc:popUpIcon="@raw/qwerty__keyicon__latin_small_letter_m" />
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="114"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_v"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_v">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_v" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
-    <Spacer mozc:keyWidth="2%" mozc:stick="left" mozc:keyBackground="transparent" />
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="13%p" mozc:keyEdgeFlags="right" mozc:isRepeatable="true">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_backspace">
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_b">
         <Flick>
-          <KeyEntity mozc:sourceId="56"
-                     mozc:keyCode="@integer/key_backspace"
-                     mozc:keyIcon="@raw/qwerty__function__delete__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/default_function_icon_height">
+          <KeyEntity app:mozc_sourceId="50"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_b"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_b">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_b" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="115"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_b"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_b">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_b" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_b"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="51"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_b"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_b">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_b" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="116"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_b"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_b">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_b" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_n">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="52"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_n"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_n">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_n" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="117"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_n"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_n">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_n" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_n"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="53"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_n"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_n">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_n" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="118"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_n"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_n">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_n" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_small_letter_m">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="54"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_m"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_m">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_small_letter_m" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="119"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_m"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_m">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_capital_letter_m" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_latin_capital_letter_m"
+                app:mozc_metaState="shift|capsLock">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="55"
+                     app:mozc_keyCode="@integer/uchar_latin_capital_letter_m"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_capital_letter_m">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__latin_capital_letter_m" />
+          </KeyEntity>
+        </Flick>
+        <Flick app:mozc_direction="down">
+          <KeyEntity app:mozc_sourceId="120"
+                     app:mozc_keyCode="@integer/uchar_latin_small_letter_m"
+                     app:mozc_keyIcon="@raw/qwerty__keyicon__latin_small_letter_m">
+            <PopUp app:mozc_popUpIcon="@raw/qwerty__keyicon__latin_small_letter_m" />
+          </KeyEntity>
+        </Flick>
+      </KeyState>
+    </Key>
+    <Spacer app:mozc_keyWidth="2%" app:mozc_stick="left" app:mozc_keyBackground="transparent" />
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="13%p" app:mozc_keyEdgeFlags="right" app:mozc_isRepeatable="true">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_backspace">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="56"
+                     app:mozc_keyCode="@integer/key_backspace"
+                     app:mozc_keyIcon="@raw/qwerty__function__delete__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/default_function_icon_height">
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
   </Row>
   <Row>
-    <Key mozc:keyBackground="qwertyFunctionWithThreeDots"
-         mozc:keyWidth="13%p" mozc:keyEdgeFlags="left">
-      <KeyState mozc:contentDescription="@string/cd_key_chartype_to_kana">
+    <Key app:mozc_keyBackground="qwertyFunctionWithThreeDots"
+         app:mozc_keyWidth="13%p" app:mozc_keyEdgeFlags="left">
+      <KeyState app:mozc_contentDescription="@string/cd_key_chartype_to_kana">
         <Flick>
-          <KeyEntity mozc:sourceId="57"
-                     mozc:keyCode="@integer/key_chartype_to_kana"
-                     mozc:longPressKeyCode="@integer/key_menu_dialog"
-                     mozc:keyIcon="@raw/qwerty__function__alphabet__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/default_function_icon_height" />
+          <KeyEntity app:mozc_sourceId="57"
+                     app:mozc_keyCode="@integer/key_chartype_to_kana"
+                     app:mozc_longPressKeyCode="@integer/key_menu_dialog"
+                     app:mozc_keyIcon="@raw/qwerty__function__alphabet__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/default_function_icon_height" />
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyHorizontalLayoutWeight="1" >
-      <KeyState mozc:contentDescription="@string/cd_key_chartype_to_abc_123">
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyHorizontalLayoutWeight="1" >
+      <KeyState app:mozc_contentDescription="@string/cd_key_chartype_to_abc_123">
         <Flick>
-          <KeyEntity mozc:sourceId="58"
-                     mozc:keyCode="@integer/key_chartype_to_abc_123"
-                     mozc:keyIcon="@raw/qwerty__function__number_alphabet__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/default_function_icon_height" />
+          <KeyEntity app:mozc_sourceId="58"
+                     app:mozc_keyCode="@integer/key_chartype_to_abc_123"
+                     app:mozc_keyIcon="@raw/qwerty__function__number_alphabet__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/default_function_icon_height" />
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="10%p">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_comma">
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="10%p">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_comma">
         <Flick>
-          <KeyEntity mozc:sourceId="59"
-                     mozc:keyCode="@integer/uchar_comma"
-                     mozc:keyIcon="@raw/qwerty__function__comma">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__comma" />
+          <KeyEntity app:mozc_sourceId="59"
+                     app:mozc_keyCode="@integer/uchar_comma"
+                     app:mozc_keyIcon="@raw/qwerty__function__comma">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__comma" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_solidus"
-                mozc:metaState="variation_uri" >
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_solidus"
+                app:mozc_metaState="variation_uri" >
         <Flick>
-          <KeyEntity mozc:sourceId="141"
-                     mozc:keyCode="@integer/uchar_solidus"
-                     mozc:keyIcon="@raw/qwerty__function__solidus">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__solidus" />
+          <KeyEntity app:mozc_sourceId="141"
+                     app:mozc_keyCode="@integer/uchar_solidus"
+                     app:mozc_keyIcon="@raw/qwerty__function__solidus">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__solidus" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_commercial_at"
-                mozc:metaState="variation_email_address" >
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_commercial_at"
+                app:mozc_metaState="variation_email_address" >
         <Flick>
-          <KeyEntity mozc:sourceId="142"
-                     mozc:keyCode="@integer/uchar_commercial_at"
-                     mozc:keyIcon="@raw/qwerty__function__commercial_at">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__commercial_at" />
-          </KeyEntity>
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key mozc:keyBackground="qwertyFunctionSpaceWithThreeDots"
-         mozc:keyWidth="21%p">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_space">
-        <Flick>
-          <KeyEntity mozc:sourceId="60"
-                     mozc:keyCode="@integer/uchar_space"
-                     mozc:longPressKeyCode="@integer/key_ime_picker_dialog"
-                     mozc:keyIcon="@raw/qwerty__function__space__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/keyboard_qwerty_space_height" />
-        </Flick>
-      </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_space" mozc:metaState="no_globe">
-        <Flick>
-          <KeyEntity mozc:sourceId="150"
-                     mozc:keyCode="@integer/uchar_space"
-                     mozc:longPressKeyCode="@integer/key_ime_picker_dialog"
-                     mozc:keyIcon="@null"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/keyboard_qwerty_space_height" />
-        </Flick>
-      </KeyState>
-    </Key>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="10%p">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_full_stop">
-        <Flick>
-          <KeyEntity mozc:sourceId="61"
-                     mozc:keyCode="@integer/uchar_full_stop"
-                     mozc:keyIcon="@raw/qwerty__function__full_stop">
-            <PopUp mozc:popUpIcon="@raw/optional__qwerty__keyicon__full_stop" />
+          <KeyEntity app:mozc_sourceId="142"
+                     app:mozc_keyCode="@integer/uchar_commercial_at"
+                     app:mozc_keyIcon="@raw/qwerty__function__commercial_at">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__commercial_at" />
           </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="10%p"
-         mozc:isRepeatable="true">
-      <KeyState mozc:contentDescription="@string/cd_key_left">
+    <Key app:mozc_keyBackground="qwertyFunctionSpaceWithThreeDots"
+         app:mozc_keyWidth="21%p">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_space">
         <Flick>
-          <KeyEntity mozc:sourceId="66"
-                     mozc:keyCode="@integer/key_left"
-                     mozc:keyIcon="@raw/qwerty__function__left_arrow__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/default_function_icon_height" />
+          <KeyEntity app:mozc_sourceId="60"
+                     app:mozc_keyCode="@integer/uchar_space"
+                     app:mozc_longPressKeyCode="@integer/key_ime_picker_dialog"
+                     app:mozc_keyIcon="@raw/qwerty__function__space__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/keyboard_qwerty_space_height" />
+        </Flick>
+      </KeyState>
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_space" app:mozc_metaState="no_globe">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="150"
+                     app:mozc_keyCode="@integer/uchar_space"
+                     app:mozc_longPressKeyCode="@integer/key_ime_picker_dialog"
+                     app:mozc_keyIcon="@null"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/keyboard_qwerty_space_height" />
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyBackground="qwertyFunction"
-         mozc:keyWidth="10%p"
-         mozc:isRepeatable="true">
-      <KeyState mozc:contentDescription="@string/cd_key_right">
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="10%p">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_full_stop">
         <Flick>
-          <KeyEntity mozc:sourceId="67"
-                     mozc:keyCode="@integer/key_right"
-                     mozc:keyIcon="@raw/qwerty__function__right_arrow__icon"
-                     mozc:iconWidth="@dimen/unlimited"
-                     mozc:iconHeight="@dimen/default_function_icon_height" />
+          <KeyEntity app:mozc_sourceId="61"
+                     app:mozc_keyCode="@integer/uchar_full_stop"
+                     app:mozc_keyIcon="@raw/qwerty__function__full_stop">
+            <PopUp app:mozc_popUpIcon="@raw/optional__qwerty__keyicon__full_stop" />
+          </KeyEntity>
         </Flick>
       </KeyState>
     </Key>
-    <Key mozc:keyBackground="qwertyFunctionWithThreeDots"
-         mozc:keyWidth="13%p" mozc:keyEdgeFlags="right"
-         mozc:defaultIconWidth="@dimen/keyboard_enter_width"
-         mozc:defaultIconHeight="@dimen/unlimited">
-      <KeyState mozc:contentDescription="@string/cd_key_uchar_linefeed">
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="10%p"
+         app:mozc_isRepeatable="true">
+      <KeyState app:mozc_contentDescription="@string/cd_key_left">
         <Flick>
-          <KeyEntity mozc:sourceId="63"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__enter__icon" >
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="66"
+                     app:mozc_keyCode="@integer/key_left"
+                     app:mozc_keyIcon="@raw/qwerty__function__left_arrow__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/default_function_icon_height" />
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key app:mozc_keyBackground="qwertyFunction"
+         app:mozc_keyWidth="10%p"
+         app:mozc_isRepeatable="true">
+      <KeyState app:mozc_contentDescription="@string/cd_key_right">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="67"
+                     app:mozc_keyCode="@integer/key_right"
+                     app:mozc_keyIcon="@raw/qwerty__function__right_arrow__icon"
+                     app:mozc_iconWidth="@dimen/unlimited"
+                     app:mozc_iconHeight="@dimen/default_function_icon_height" />
+        </Flick>
+      </KeyState>
+    </Key>
+    <Key app:mozc_keyBackground="qwertyFunctionWithThreeDots"
+         app:mozc_keyWidth="13%p" app:mozc_keyEdgeFlags="right"
+         app:mozc_defaultIconWidth="@dimen/keyboard_enter_width"
+         app:mozc_defaultIconHeight="@dimen/unlimited">
+      <KeyState app:mozc_contentDescription="@string/cd_key_uchar_linefeed">
+        <Flick>
+          <KeyEntity app:mozc_sourceId="63"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__enter__icon" >
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_composing_done"
-                mozc:metaState="composing">
+      <KeyState app:mozc_contentDescription="@string/cd_key_composing_done"
+                app:mozc_metaState="composing">
         <Flick>
-          <KeyEntity mozc:sourceId="143"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__enter__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="143"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__enter__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_done"
-                mozc:metaState="action_done">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_done"
+                app:mozc_metaState="action_done">
         <Flick>
-          <KeyEntity mozc:sourceId="144"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_done__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="144"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_done__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_go"
-                mozc:metaState="action_go">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_go"
+                app:mozc_metaState="action_go">
         <Flick>
-          <KeyEntity mozc:sourceId="145"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_go__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="145"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_go__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_next"
-                mozc:metaState="action_next">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_next"
+                app:mozc_metaState="action_next">
         <Flick>
-          <KeyEntity mozc:sourceId="146"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_next__icon" >
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="146"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_next__icon" >
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_previous"
-                mozc:metaState="action_previous">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_previous"
+                app:mozc_metaState="action_previous">
         <Flick>
-          <KeyEntity mozc:sourceId="147"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_previous__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="147"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_previous__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_search"
-                mozc:metaState="action_search">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_search"
+                app:mozc_metaState="action_search">
         <Flick>
-          <KeyEntity mozc:sourceId="148"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_search__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="148"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_search__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>
-      <KeyState mozc:contentDescription="@string/cd_key_action_send"
-                mozc:metaState="action_send">
+      <KeyState app:mozc_contentDescription="@string/cd_key_action_send"
+                app:mozc_metaState="action_send">
         <Flick>
-          <KeyEntity mozc:sourceId="149"
-                     mozc:keyCode="@integer/uchar_linefeed"
-                     mozc:longPressKeyCode="@integer/key_symbol_emoji"
-                     mozc:longPressTimeoutTrigger="false"
-                     mozc:keyIcon="@raw/function__action_send__icon">
-            <PopUp mozc:popUpLongPressIcon="@raw/function__symbol__popup"
-                   mozc:popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
+          <KeyEntity app:mozc_sourceId="149"
+                     app:mozc_keyCode="@integer/uchar_linefeed"
+                     app:mozc_longPressKeyCode="@integer/key_symbol_emoji"
+                     app:mozc_longPressTimeoutTrigger="false"
+                     app:mozc_keyIcon="@raw/function__action_send__icon">
+            <PopUp app:mozc_popUpLongPressIcon="@raw/function__symbol__popup"
+                   app:mozc_popUpIconHeight="@dimen/key_preview_emoji_icon_height" />
           </KeyEntity>
         </Flick>
       </KeyState>

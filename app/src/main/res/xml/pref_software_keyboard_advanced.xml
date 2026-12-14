@@ -30,7 +30,7 @@
  OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
-                  xmlns:mozc="http://schemas.android.com/apk/res-auto" >
+                  xmlns:app="http://schemas.android.com/apk/res-auto" >
   <PreferenceCategory android:title="@string/pref_software_keyboard_preferences_portrait_title"
                       android:key="pref_software_keyboard_advanced_portrait_key"
                       android:persistent="false" >
@@ -62,10 +62,10 @@
         android:title="@string/pref_flick_sensitivity_title"
         android:max="10"
         android:defaultValue="0"
-        mozc:seekbar_offset="-10"
-        mozc:seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
-        mozc:seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
-        mozc:seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
+        app:mozc_seekbar_offset="-10"
+        app:mozc_seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
+        app:mozc_seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
+        app:mozc_seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
 
     <ListPreference
         android:defaultValue="FILL"
@@ -81,10 +81,10 @@
         android:title="@string/pref_keyboard_height_ratio_title"
         android:max="130"
         android:defaultValue="100"
-        mozc:seekbar_offset="70"
-        mozc:seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
-        mozc:seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
-        mozc:seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
+        app:mozc_seekbar_offset="70"
+        app:mozc_seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
+        app:mozc_seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
+        app:mozc_seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
     </PreferenceCategory>
 
   <PreferenceCategory android:title="@string/pref_software_keyboard_preferences_landscape_title"
@@ -128,10 +128,10 @@
         android:dependency="pref_use_portrait_keyboard_settings_for_landscape_key"
         android:max="10"
         android:defaultValue="0"
-        mozc:seekbar_offset="-10"
-        mozc:seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
-        mozc:seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
-        mozc:seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
+        app:mozc_seekbar_offset="-10"
+        app:mozc_seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
+        app:mozc_seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
+        app:mozc_seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
     <ListPreference
         android:dependency="pref_use_portrait_keyboard_settings_for_landscape_key"
         android:defaultValue="FILL"
@@ -148,9 +148,9 @@
         android:dependency="pref_use_portrait_keyboard_settings_for_landscape_key"
         android:max="130"
         android:defaultValue="100"
-        mozc:seekbar_offset="70"
-        mozc:seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
-        mozc:seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
-        mozc:seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
+        app:mozc_seekbar_offset="70"
+        app:mozc_seekbar_low_text="@string/pref_flick_sensitivity_seekbar_low_text"
+        app:mozc_seekbar_middle_text="@string/pref_flick_sensitivity_seekbar_middle_text"
+        app:mozc_seekbar_high_text="@string/pref_flick_sensitivity_seekbar_high_text" />
   </PreferenceCategory>
 </PreferenceScreen>

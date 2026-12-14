@@ -88,10 +88,10 @@ public interface MozcImageCapableView {
                             R.styleable.MozcImageView);
             try {
                 maxImageWidth =
-                        typedArray.getDimensionPixelOffset(R.styleable.MozcImageView_maxImageWidth,
+                        typedArray.getDimensionPixelOffset(R.styleable.MozcImageView_mozc_maxImageWidth,
                                 UNSPECIFIED_SIZE);
                 maxImageHeight =
-                        typedArray.getDimensionPixelOffset(R.styleable.MozcImageView_maxImageHeight,
+                        typedArray.getDimensionPixelOffset(R.styleable.MozcImageView_mozc_maxImageHeight,
                                 UNSPECIFIED_SIZE);
             } finally {
                 typedArray.recycle();
