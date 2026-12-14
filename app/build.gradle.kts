@@ -39,13 +39,12 @@ configure<ApplicationExtension> {
 dependencies {
     implementation(libs.guava)
     implementation(libs.protobuf.java)
-    implementation(libs.kotlin.stdlib)
-    implementation(libs.core.ktx)
-    implementation(libs.appcompat)
+    implementation(libs.androidx.core.ktx)
+    implementation(libs.androidx.appcompat)
     implementation(libs.material)
     implementation(libs.httpclient)
     implementation(libs.jsr305)
     testImplementation(libs.junit)
-    androidTestImplementation(libs.ext.junit)
-    androidTestImplementation(libs.espresso.core)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.espresso.core)
 }
