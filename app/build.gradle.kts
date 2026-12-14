@@ -1,19 +1,13 @@
-import com.android.build.api.dsl.ApplicationExtension
-
 plugins {
-    alias(libs.plugins.android.application)
+    id(libs.plugins.android.library.get().pluginId)
 }
 
-configure<ApplicationExtension> {
+android {
     namespace = "io.github.lee0701.mozc.custom"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "io.github.lee0701.mozc.custom"
-        minSdk = 21
-        targetSdk = 37
-        versionCode = 6028152
-        versionName = "2.23.2815.103-arm"
+        minSdk = 24
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
